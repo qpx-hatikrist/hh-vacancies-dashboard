@@ -1,0 +1,13 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+data/raw/*.json
+data/raw/*.csv
+*.db
+*.pbix
+.dbeaver/
+.project
+*.bak
